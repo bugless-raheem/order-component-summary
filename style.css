@@ -1,0 +1,201 @@
+body {
+  background-color: rgb(212, 212, 245);
+  text-align: center;
+  font-family: "red hat display", sans-serif;
+  font-family: "Red Hat Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100px;
+  /* overflow: hidden; */
+}
+
+.card {
+  background-color: white;
+  height: 640px;
+  width: 450px;
+  display: inline-block;
+  border-radius: 16px;
+  position: relative;
+  bottom: 440px;
+}
+
+.pg2 {
+  display: flex;
+  background-color: rgb(239, 243, 245);
+  border-radius: 15px;
+  margin-left: 43px;
+  margin-right: 43px;
+}
+
+.icon {
+  padding-left: 16px;
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+.plan {
+  display: inline-block;
+  padding-left: 14px;
+}
+
+.change {
+  padding-left: 140px;
+  margin-top: 35px;
+}
+
+.ap {
+  margin-top: 30%;
+  color: rgb(37, 53, 107);
+}
+#money {
+  margin-top: -8px;
+  color: rgb(107, 114, 146);
+}
+#btn1 {
+  margin-top: 30px;
+  border: none;
+  background-color: rgb(56, 82, 230);
+  height: 47px;
+  width: 365px;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2) 5px 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.8s ease, o.8s ease;
+}
+#btn1:hover {
+  background-color: rgb(32, 32, 114);
+  color: white;
+}
+
+.btn2 {
+  margin-top: 12px;
+  border: none;
+  background-color: white;
+  height: 47px;
+  width: 365px;
+  border-radius: 15px;
+  color: rgb(107, 114, 146);
+  cursor: pointer;
+  transition: background-color 0.8s ease, 0.8s ease;
+}
+
+.btn2:hover {
+  background-color: rgb(212, 147, 138);
+}
+#image {
+  border-top-right-radius: 16px;
+  border-top-left-radius: 16px;
+}
+#paragraph {
+  color: rgb(107, 114, 146);
+  padding-left: 60px;
+  padding-right: 60px;
+  font-size: 18px;
+}
+.text {
+  color: rgb(37, 53, 107);
+  font-weight: 700;
+}
+
+.hero {
+  overflow: hidden;
+}
+@media (max-width: 600px) {
+  .hero {
+    font-size: 10px;
+  }
+  .card {
+    margin-top: 50px;
+    background-color: white;
+    height: 520px;
+    width: 320px;
+    display: inline-block;
+    border-radius: 16px;
+    position: relative;
+    bottom: 440px;
+  }
+  #image {
+    position: relative;
+    bottom: 50px;
+    margin-top: 50px;
+    border-top-right-radius: 16px;
+    border-top-left-radius: 16px;
+    width: 320px;
+  }
+  #paragraph {
+    color: rgb(107, 114, 146);
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: 14px;
+    position: relative;
+    bottom: 23px;
+  }
+  .plan {
+    display: inline-block;
+    padding-left: 14px;
+    padding-top: 11px;
+    position: relative;
+  }
+  .ap {
+    margin-top: 9%;
+    color: rgb(37, 53, 107);
+    font-size: small;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .icon {
+    padding-left: 16px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    height: 40px;
+  }
+  #money {
+    margin-top: -8px;
+    color: rgb(107, 114, 146);
+    font-size: small;
+  }
+  .change {
+    /* padding-left: 140px; */
+    position: relative;
+    right: 100px;
+    bottom: 8px;
+    margin-top: 35px;
+    font-size: 12px;
+  }
+  #btn1 {
+    margin-top: 30px;
+    border: none;
+    background-color: rgb(56, 82, 230);
+    height: 47px;
+    width: 245px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2) 5px 5px 15px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.8s ease, o.8s ease;
+    position: relative;
+    bottom: 23px;
+  }
+  .btn2 {
+    margin-top: 12px;
+    border: none;
+    background-color: white;
+    height: 47px;
+    width: 245px;
+    border-radius: 15px;
+    color: rgb(107, 114, 146);
+    cursor: pointer;
+    transition: background-color 0.8s ease, 0.8s ease;
+    position: relative;
+    bottom: 23px;
+  }
+  .text {
+    color: rgb(37, 53, 107);
+    font-weight: 700;
+    position: relative;
+    bottom: 29px;
+  }
+  .pg2 {
+    position: relative;
+    bottom: 23px;
+  }
+}
